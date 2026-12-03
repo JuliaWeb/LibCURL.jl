@@ -38,7 +38,7 @@ discard_write(ptr::Ptr{Cchar}, size::Csize_t, n::Csize_t, userdata::Ptr{Cvoid}):
         curl = curl_easy_init()
         curl == C_NULL && error("curl_easy_init() failed")
 
-        url = "https://github.com/JuliaWeb/LibCURL.jl/blob/master/README.md"
+        url = "https://raw.githubusercontent.com/JuliaWeb/LibCURL.jl/master/README.md"
         filename = joinpath(mktempdir(), "README.md")
 
         @testset "julia download" begin
